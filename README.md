@@ -67,6 +67,7 @@
 | ------- |
 | [0069-sqrtx](https://github.com/raaaj1903/LeetCode_Question/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/raaaj1903/LeetCode_Question/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/raaaj1903/LeetCode_Question/tree/master/0278-first-bad-version) |
 ## Newton's Method
 |  |
 | ------- |
@@ -97,4 +98,8 @@
 | ------- |
 | [0070-climbing-stairs](https://github.com/raaaj1903/LeetCode_Question/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/raaaj1903/LeetCode_Question/tree/master/0509-fibonacci-number) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/raaaj1903/LeetCode_Question/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
